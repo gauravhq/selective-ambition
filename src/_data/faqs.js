@@ -146,7 +146,7 @@ const groups = [
       },
       {
         q: "Is FOMO a real psychological thing or just a buzzword?",
-        a: "It is a genuine, studied phenomenon and not only internet slang. Researchers describe the fear of missing out as a persistent worry that others are having rewarding experiences you are absent from, and link it to social media use, lower mood, and unmet psychological needs. Naming it helps, because it turns a vague restlessness into something you can actually work on.",
+        a: "It is a genuine, studied phenomenon, not just internet slang. Researchers describe the fear of missing out as a persistent worry that others are having rewarding experiences you are absent from, and link it to social media use, lower mood, and unmet psychological needs. Naming it helps, because it turns a vague restlessness into something you can actually work on.",
       },
       {
         q: "Why do I feel worse after checking what everyone else is doing?",
@@ -250,7 +250,7 @@ const groups = [
       },
       {
         q: "How do I stop comparing myself to people online?",
-        a: "Curate the input rather than fighting the reflex. Comparison is largely automatic, so the practical lever is what reaches your eyes: unfollow the accounts that reliably leave you feeling behind, and keep the ones that do not. Think of it as an audit of what you allow into your head. You cannot suppress comparison, but you can change the sample.",
+        a: "Choose the input rather than fighting the reflex. Comparison is largely automatic, so the practical lever is what reaches your eyes: unfollow the accounts that reliably leave you feeling behind, and keep the ones that do not. Think of it as an audit of what you allow into your head. You cannot suppress comparison, but you can change the sample.",
         link: "/blog/the-input-audit/",
         linkText: "The input audit",
       },
@@ -290,7 +290,7 @@ const groups = [
       },
       {
         q: "Why do I feel bad after looking at other people's holidays and homes?",
-        a: "Because the images are curated and your reaction is not. What you see has been selected, edited, and stripped of cost and boredom, and comparison does not correct for any of that. Hedonic adaptation also means the people in those pictures got used to it far faster than you would imagine. Look less, and look at fewer people.",
+        a: "Because the images are staged and your reaction is not. What you see has been selected, edited, and stripped of cost and boredom, and comparison does not correct for any of that. Hedonic adaptation also means the people in those pictures got used to it far faster than you would imagine. Look less, and look at fewer people.",
       },
     ],
   },
@@ -374,7 +374,7 @@ const groups = [
       },
       {
         q: "How much rest do I actually need?",
-        a: "More than the minimum you can survive on, and of more than one kind. Restorative time is not only sleep: solitude, unstructured hours, real social contact, and time away from screens each repair something different. If you are sleeping enough and still feel depleted, you are probably short of a kind of rest that sleep cannot supply.",
+        a: "More than the minimum you can survive on, and of more than one kind. Restorative time is more than sleep: solitude, unstructured hours, real social contact, and time away from screens each repair something different. If you are sleeping enough and still feel depleted, you are probably short of a kind of rest that sleep cannot supply.",
         link: "/blog/seven-types-of-rest/",
         linkText: "Seven types of rest",
       },

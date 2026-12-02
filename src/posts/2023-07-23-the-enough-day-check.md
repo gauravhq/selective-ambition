@@ -3,7 +3,7 @@ title: The Enough-Day Check
 date: 2023-07-23
 pageDescription: "A one-question nightly check for whether an ordinary day was actually enough."
 ---
-At the end of the day, ask yourself one question: was today enough? Not extraordinary. Not productive. Not impressive enough to mention to anyone. Just enough. Enough conversation, enough rest, enough of the ordinary moments that made up the day.
+When the day ends, ask yourself one question: was today enough? Not extraordinary. Not productive. Not impressive enough to mention to anyone. Just enough. Enough conversation, enough rest, enough of the ordinary moments that made up the day.
 
 If the answer is yes, do not rush past it looking for the catch. Notice it. Let it be good, without adding a but at the end. You are allowed a day that was simply enough, with nothing left over to prove.
 

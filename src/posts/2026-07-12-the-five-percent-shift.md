@@ -9,4 +9,4 @@ So start smaller. Not a clean break, a five per cent shift. One evening reclaime
 
 Five per cent sounds like nothing. It is not. For some people, protecting a single hour is the bravest thing they will do all year, precisely because it happens inside a life that does not make it easy.
 
-JOMO is not only for people who can walk away. It is most needed by the people who cannot. You do not have to burn your life down to change it. You just have to move one thing, on purpose, and notice how the whole week feels different afterward.
+JOMO is not just for people who can walk away. It is most needed by the people who cannot. You do not have to burn your life down to change it. You just have to move one thing, on purpose, and notice how the whole week feels different afterward.

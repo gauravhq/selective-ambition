@@ -7,6 +7,6 @@ You do not have an internal gauge that tells you how you are doing. No dial for 
 
 In 1954, the psychologist Leon Festinger described this as social comparison theory, the idea that without an objective standard, people size themselves up against others nearby. Festinger was writing about villages, where the relevant group was maybe fifty people. Now the comparison group is the internet, billions of people, nearly all of them showing their best moment and hiding the rest. Same wiring. A completely different scale.
 
-That gap is the trap. You are not losing to fifty neighbors anymore. You are losing to a curated highlight reel drawn from the whole planet, and no one can win that contest.
+That gap is the trap. You are not losing to fifty neighbors anymore. You are losing to an edited highlight reel drawn from the whole planet, and no one can win that contest.
 
 Knowing the comparing itself is hardwired, not a personal failing, takes some of the shame out of it. You are not weak for noticing who is ahead. You are just running old wiring on a new and much bigger village.

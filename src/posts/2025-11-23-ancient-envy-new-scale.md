@@ -9,4 +9,4 @@ The Romans had a word for it: invidia, envy of a neighbour's good fortune, commo
 
 So the urge itself is ancient. Every generation before this one has had to wrestle with some version of the same pull, the same sideways glance, the same quiet arithmetic of who has more.
 
-What changed is not the impulse. What changed is the scale. A monk in a small stone room measured himself against a handful of other monks he saw every day. Your phone hands you millions of comparisons before you have even finished breakfast, curated and endless, and none of them know a single thing about your actual life.
+What changed is not the impulse. What changed is the scale. A monk in a small stone room measured himself against a handful of other monks he saw every day. Your phone hands you millions of comparisons before you have even finished breakfast, filtered and endless, and none of them know a single thing about your actual life.
